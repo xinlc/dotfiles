@@ -1,0 +1,5 @@
+interface:
+  display_name: "Codex Delegate"
+  short_description: "指挥 Codex CLI 编码并由当前代理独立只读审查与返工"
+policy:
+  allow_implicit_invocation: false

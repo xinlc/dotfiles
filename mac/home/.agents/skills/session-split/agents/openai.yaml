@@ -1,0 +1,5 @@
+interface:
+  display_name: "Session Split"
+  short_description: "大任务垂直切片拆分与跨干净会话接力执行"
+policy:
+  allow_implicit_invocation: false

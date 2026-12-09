@@ -60,6 +60,7 @@
 - [钉钉](https://page.dingtalk.com/wow/dingtalk/act/download) - 企业办公工具
 - [腾讯会议](https://meeting.tencent.com/download/) - 会议。
 - [Chrome](https://www.google.cn/chrome/) - 最好用的浏览器没有之一
+- [ego lite](https://github.com/citrolabs/ego-lite) - 让 AI Agent 执行网页自动化最快的浏览器
 - [Qutebrowser](https://github.com/qutebrowser/qutebrowser) - 如果您正在寻找一款使用Vim风格的键盘操作的浏览器，那么开源的Qutebrowser将会是个不错的选择。
 - [Vieb](https://github.com/Jelmerro/Vieb) - 类似 Qutebrowser。
 - [Firefox](http://www.firefox.com.cn) - 信仰浏览器
@@ -123,6 +124,7 @@
 - [MiaoYan](https://github.com/tw93/MiaoYan) - MacOS 轻量级 Markdown 应用程序
 - [Tolaria](https://github.com/refactoringhq/tolaria) - Markdown 知识库
 - [花笺](https://github.com/Achilng/floral-notepaper) - 轻量优雅的跨平台桌面便签工具，支持 Markdown 编辑与预览
+- [ArcMD](https://github.com/Ciao1019/ArcMD) - Arc 风格的 Markdown 编辑器
 - [Visual Studio Code](https://code.visualstudio.com) - 全能代码编辑器
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/) - java 开发集成环境
 - [DataGrip](https://www.jetbrains.com/datagrip/) - 数据库工具。
@@ -344,6 +346,7 @@ brew bundle --file ~/Brewfile
 # devtoys - 开发工具集。https://github.com/ObuchiYuki/DevToysMac
 # motrix - 全能下载器。https://github.com/agalwood/Motrix
 # flameshot - 截图/钉图/反色绘制/数字标注。 https://github.com/flameshot-org/flameshot
+# mg-chao/tap/snow-shot - 支持截图标注、滚动长截图、离线 OCR、贴图与录屏。 https://github.com/mg-chao/snow-shot
 
 ```
 

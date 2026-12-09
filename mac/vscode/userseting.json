@@ -34,10 +34,6 @@
   "workbench.iconTheme": "catppuccin-macchiato",
   "workbench.editor.enablePreview": false,
   "workbench.startupEditor": "newUntitledFile",
-  // "workbench.editorAssociations": {
-  //   "*.md": "default"
-  // },
-  "workbench.colorTheme": "Catppuccin Macchiato",
 
   // 避免终端 alt 键输入特殊字符
   "terminal.integrated.macOptionIsMeta": true,
@@ -176,27 +172,10 @@
   "vim.searchHighlightColor": "rgba(255, 0, 0, 0.8)",
 
   "extensions.ignoreRecommendations": true,
-  "extensions.autoUpdate": false,
+  "extensions.autoUpdate": "off",
   "files.autoSave": "off",
   "hediet.vscode-drawio.theme": "Kennedy",
   "vscode-office.autoTheme": true,
-
-  "eslint.validate": [
-    "javascript",
-    "javascriptreact",
-    {
-      "language": "typescript",
-      "autoFix": true
-    },
-    {
-      "language": "typescriptreact",
-      "autoFix": true
-    },
-    {
-      "language": "vue",
-      "autoFix": true
-    }
-  ],
   "[json]": {
     "editor.defaultFormatter": "vscode.json-language-features"
   },
@@ -222,19 +201,35 @@
   "git.openRepositoryInParentFolders": "never",
   // "editor.fontFamily": "'FiraCode Nerd Font Mono', 'LXGW WenKai Mono'",
   // "editor.fontLigatures": true,
-"editor.fontFamily": "'MonaspiceKr NFM', 'LXGW WenKai Mono'",
+  // "editor.fontFamily": "'MonaspiceKr NFM', 'LXGW WenKai Mono'",
+  "editor.fontFamily": "'Maple Mono Normal NF CN', 'LXGW WenKai Mono'",
+  "editor.fontLigatures": "'calt', 'cv01', 'ss01', 'zero'",
   // "editor.fontLigatures": "'calt', 'liga', 'dlig', 'ss01', 'ss02'",
   // "editor.fontLigatures": "'liga', 'dlig', 'ss01', 'ss02'",
-  "editor.fontLigatures": false,
+  // "editor.fontLigatures": false,
   "extensions.experimental.affinity": {
     "asvetliakov.vscode-neovim": 1
   },
   "vscode-neovim.compositeKeys": {
     "jj": {
-        "command": "vscode-neovim.escape"
+      "command": "vscode-neovim.escape"
     }
   },
   "vscode-neovim.neovimExecutablePaths.darwin": "/opt/homebrew/bin/nvim",
   "vscode-neovim.neovimInitVimPaths.darwin": "~/.config/nvim/init.lua",
   "workbench.editor.empty.hint": "hidden",
+  "[yaml]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "workbench.colorTheme": "Catppuccin Macchiato",
+  "chat.disableAIFeatures": true
 }
