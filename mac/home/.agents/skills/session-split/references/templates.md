@@ -36,10 +36,10 @@
 
 ## 2. 垂直切片总览
 
-| 编号 | 子任务 | 前置依赖 | 可独立验证成果 | 预计主要改动范围 | 任务单 |
-|---|---|---|---|---|---|
-| T01 | <切片 1> | 无 | <完成后可直接验证的能力> | `<dir/file>` | [T01](tasks/T01-xxx.md) |
-| T02 | <切片 2> | T01 | <完成后可直接验证的能力> | `<dir/file>` | [T02](tasks/T02-xxx.md) |
+| 编号 | 子任务 | 前置依赖 | 推荐执行器 | 可独立验证成果 | 预计主要改动范围 | 任务单 |
+|---|---|---|---|---|---|---|
+| T01 | <切片 1（如后端接口）> | 无 | `/codex-delegate` | <完成后可直接验证的能力> | `<dir/file>` | [T01](tasks/T01-xxx.md) |
+| T02 | <切片 2（如前端页面）> | T01 | `/subagent-delegate` | <完成后可直接验证的能力> | `<dir/file>` | [T02](tasks/T02-xxx.md) |
 
 ## 3. 全局收尾与综合验证
 全部切片 `done` 后统一核对：
@@ -82,6 +82,7 @@
 # T01：<切片标题>
 
 - **前置依赖**：无（或 `T01` 必须为 `done`）
+- **推荐执行器**：`/codex-delegate` / `/subagent-delegate` / 直做
 - **状态**：以 `../state.md` 为准
 
 ## 1. 目标与验收标准
@@ -104,12 +105,12 @@
 
 ```text
 /session-split
+</codex-delegate 或 /subagent-delegate；若本切片为「直做」则删去本行>
 在当前干净会话只执行并交付单个子任务（在 Codex 中请将首行改为 $session-split）：
 - 计划目录：<计划目录路径，如 .task-plans/xxx>
 - 目标切片：T01（tasks/T01-xxx.md）
 
 请先只读 plan.md、state.md 与 tasks/T01-xxx.md，核对前置状态和工作区现状后实施并运行最小验证；完成后回填本任务单交付记录与 state.md 的交接摘要，不要顺手做下一个子任务。
-（如需搭配执行器，请在同一条消息显式调用 /codex-delegate 或 /subagent-delegate。）
 ```
 
 ---

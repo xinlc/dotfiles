@@ -1,0 +1,5 @@
+interface:
+  display_name: "OMP Delegate"
+  short_description: "指挥外部 omp CLI 编码并按共享协议独立只读审查与返工"
+policy:
+  allow_implicit_invocation: false

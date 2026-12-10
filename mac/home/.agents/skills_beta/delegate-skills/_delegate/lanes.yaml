@@ -1,0 +1,64 @@
+# 个人 Delegate 车道映射配置（Direction A）
+# 说明：
+# - 上层（如 session-split）按语义车道标注任务，不写死底层 CLI；
+# - 需要更换某车道的执行工具或默认参数时，只改本文件即可；
+# - 本文件支持被 run-helper.py lanes 直接解析（保持简明两级 YAML，不使用复杂锚点）。
+
+version: 1
+
+lanes:
+  backend:
+    skill: codex-delegate
+    driver: codex
+    binary: codex
+    description: "后端接口、SQL/数据访问、复杂业务逻辑与缺陷修复（GPT 编码 + 编排审查）"
+    permission: "workspace-write"
+    notes: "默认沿用 ~/.codex/config.toml"
+
+  frontend:
+    skill: subagent-delegate
+    driver: subagent
+    binary: ""
+    description: "前端页面、组件、样式与视觉交互（当前会话选 Gemini 时由 Gemini 原生子代理编写）"
+    permission: "inherit"
+    notes: "若在非 Antigravity 宿主（如 Codex/Claude Code）想调 Gemini 写前端，可临时改用 agy-delegate"
+
+  frontend-cli:
+    skill: agy-delegate
+    driver: agy
+    binary: agy
+    description: "通过独立 agy CLI 执行前端或通用编码任务（与主会话进程隔离）"
+    permission: "accept-edits + sandbox"
+    notes: "自动开启 --disable-slash-commands 防止递归触发技能"
+
+  multi:
+    skill: omp-delegate
+    driver: omp
+    binary: omp
+    description: "多模型切换、预设角色或深度探索型编码任务（Oh My Pi CLI）"
+    permission: "write"
+    notes: "自动开启 --no-skills 防止递归触发技能；可按需传 --model / --preset / --thinking"
+
+  claude:
+    skill: claude-delegate
+    driver: claude
+    binary: claude
+    description: "长上下文代码理解、重构或需要 Claude 模型实现的任务"
+    permission: "acceptEdits"
+    notes: "待本机安装 claude 后首次运行前核验 claude --help"
+
+  deepseek:
+    skill: dsh-delegate
+    driver: dsh
+    binary: dsh
+    description: "算法、数据处理或希望由 DeepSeek Harness 执行的独立任务"
+    permission: "headless"
+    notes: "待本机安装 dsh 后首次运行前核验 dsh --help 与插件参数"
+
+  direct:
+    skill: ""
+    driver: direct
+    binary: ""
+    description: "纯文档、配置微调、跨切片联调收尾或单会话极小改动，由当前会话直接完成"
+    permission: "current-session"
+    notes: "不额外派单，保持最轻开销"
